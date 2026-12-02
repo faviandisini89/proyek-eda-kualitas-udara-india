@@ -1,0 +1,27 @@
+City,negara_bagian,zona_wilayah,jumlah_hari,rata_aqi,median_aqi,maks_aqi,rata_pm25
+Ahmedabad,Gujarat,Barat,2009,339.86,229,2049,61.83
+Delhi,Delhi,Utara,2009,258.78,257,716,117.13
+Patna,Bihar,Timur,1858,214.41,163,619,110.55
+Lucknow,Uttar Pradesh,Utara,2009,212.2,187,707,106.61
+Gurugram,Haryana,Utara,1679,210.7,176,891,110.82
+Talcher,Odisha,Timur,925,159.42,118,570,58.85
+Jorapokhar,Jharkhand,Timur,1169,145.21,118,604,53.65
+Brajrajnagar,Odisha,Timur,938,142.54,118,355,61
+Guwahati,Assam,Timur Laut,502,139.8,100,956,63.66
+Kolkata,West Bengal,Timur,814,138.9,101.5,475,63.3
+Jaipur,Rajasthan,Barat,1114,133.4,121,457,54.44
+Bhopal,Madhya Pradesh,Tengah,289,132.26,118,312,50.01
+Amritsar,Punjab,Utara,1221,119.77,107,869,54.75
+Visakhapatnam,Andhra Pradesh,Selatan,1462,117.42,117,387,47.22
+Chennai,Tamil Nadu,Selatan,2009,114.72,104,449,50.32
+Mumbai,Maharashtra,Barat,2009,113.12,118,307,43.35
+Hyderabad,Telangana,Selatan,2006,109.76,107,737,47.12
+Kochi,Kerala,Selatan,162,104.62,100,277,31.43
+Amaravati,Andhra Pradesh,Selatan,951,97.93,86,312,38.44
+Chandigarh,Chandigarh,Utara,304,96.85,83,335,41.5
+Bengaluru,Karnataka,Selatan,2009,95.49,88,352,36.75
+Ernakulam,Kerala,Selatan,162,93.78,95.5,180,25.53
+Thiruvananthapuram,Kerala,Selatan,1112,78.15,69,230,28.81
+Coimbatore,Tamil Nadu,Selatan,386,77.92,77.5,120,29.55
+Shillong,Meghalaya,Timur Laut,310,75.54,69.5,182,34.49
+Aizawl,Mizoram,Timur Laut,113,36.24,24,118,17.69
